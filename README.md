@@ -6,3 +6,9 @@ Repository Keamanan Perangkat Lunak (KPPL) - RPL 5C.
 - `dokumen/` - Berisi dokumen terkait
 - `bukti/` - Berisi bukti pengerjaan / dokumentasi
 - `laporan/` - Berisi laporan
+
+ANGGOTA KELOMPOK
+-AKSHA ANDESTIAN 6304240083
+-M IQBAL SYAHBANI 6304240077
+
+
